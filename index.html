@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="vi" data-lang="vi" data-title-vi="Nông Trại Mộng Mơ — Game Nông Trại Thư Giãn Offline" data-title-en="Dreamy Farm — Cozy Offline Farming Game">
+<html lang="en" data-lang="en" data-meta-title-key="meta.index.title" data-meta-desc-key="meta.index.desc">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Nông Trại Mộng Mơ — Game Nông Trại Thư Giãn Offline</title>
-  <meta name="description" content="Nông Trại Mộng Mơ (Dreamy Farm) — Trồng 36 hạt giống, nuôi thú cưng, thả 16 loài cá quý, nấu ăn, giao đơn hàng và trang trí nhà. Chơi 100% offline trên Android và iOS.">
-  <meta property="og:title" content="Nông Trại Mộng Mơ — Dreamy Farm">
-  <meta property="og:description" content="Trồng trọt, chăn nuôi, thả cá, nấu ăn & trang trí nhà. Hỗ trợ 29 ngôn ngữ, chơi mượt mà không cần mạng.">
+  <title>Dreamy Farm — Cozy Offline Farming Game</title>
+  <meta name="description" content="Dreamy Farm — Grow 36 crops, care for adorable animals, raise 16 fish species, cook dishes, fulfill orders, and decorate your home. Play 100% offline on Android and iOS.">
+  <meta property="og:title" content="Dreamy Farm — Cozy Offline Farming Game">
+  <meta property="og:description" content="Grow crops, raise animals, fish, cook &amp; decorate your home. 29 languages, smooth 100% offline play.">
   <meta property="og:image" content="assets/hero-banner.jpg">
   <meta property="og:type" content="website">
   <link rel="icon" type="image/png" href="assets/favicon.png">
@@ -15,68 +15,52 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <script src="i18n.js" defer></script>
   <script src="site.js" defer></script>
 </head>
 <body>
-  <a class="skip-link" href="#main-content">
-    <span data-i18n="vi">Chuyển tới nội dung chính</span>
-    <span data-i18n="en">Skip to main content</span>
-  </a>
+  <a class="skip-link" href="#main-content" data-i18n-key="skip">Skip to main content</a>
 
   <header class="site-header">
     <div class="container header-inner">
       <a class="site-brand" href="index.html">
         <img src="assets/app-icon.png" alt="" width="44" height="44">
-        <span data-i18n="vi">Nông Trại Mộng Mơ</span>
-        <span data-i18n="en">Dreamy Farm</span>
+        <span data-i18n-key="brand.name">Dreamy Farm</span>
       </a>
 
-      <nav class="site-nav" aria-label="Primary navigation">
+      <nav class="site-nav" aria-label="Primary navigation" data-i18n-aria="nav.label">
         <button class="menu-button" type="button" popovertarget="site-menu" popovertargetaction="toggle" aria-controls="site-menu">
           <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
             <path d="M4 7h16M4 12h16M4 17h16"/>
           </svg>
-          <span>Menu</span>
+          <span data-i18n-key="nav.menu">Menu</span>
         </button>
 
         <ul id="site-menu" class="site-menu" popover="auto">
-          <li>
-            <a href="index.html" aria-current="page">
-              <span data-i18n="vi">Trang chủ</span>
-              <span data-i18n="en">Home</span>
-            </a>
-          </li>
-          <li>
-            <a href="#features">
-              <span data-i18n="vi">Tính năng</span>
-              <span data-i18n="en">Features</span>
-            </a>
-          </li>
-          <li>
-            <a href="#screenshots">
-              <span data-i18n="vi">Hình ảnh</span>
-              <span data-i18n="en">Screenshots</span>
-            </a>
-          </li>
-          <li>
-            <a href="privacy-policy.html">
-              <span data-i18n="vi">Chính sách bảo mật</span>
-              <span data-i18n="en">Privacy Policy</span>
-            </a>
-          </li>
-          <li>
-            <a href="terms.html">
-              <span data-i18n="vi">Điều khoản sử dụng</span>
-              <span data-i18n="en">Terms of Service</span>
-            </a>
-          </li>
+          <li><a href="index.html" aria-current="page" data-i18n-key="nav.home">Home</a></li>
+          <li><a href="#features" data-i18n-key="nav.features">Features</a></li>
+          <li><a href="#screenshots" data-i18n-key="nav.screenshots">Screenshots</a></li>
+          <li><a href="privacy-policy.html" data-i18n-key="nav.privacy">Privacy Policy</a></li>
+          <li><a href="terms.html" data-i18n-key="nav.terms">Terms of Service</a></li>
         </ul>
       </nav>
 
       <div class="header-actions">
-        <div class="lang-switch" role="group" aria-label="Language">
-          <button class="lang-btn" type="button" data-set-lang="vi" aria-pressed="true">VI</button>
-          <button class="lang-btn" type="button" data-set-lang="en" aria-pressed="false">EN</button>
+        <div class="lang-picker">
+          <label class="sr-only" for="lang-select" data-i18n-key="lang.label">Language</label>
+          <svg class="lang-icon" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"/>
+            <path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+          </svg>
+          <select id="lang-select" class="lang-select" name="lang" autocomplete="off">
+            <option value="en" selected>English</option>
+            <option value="vi">Tiếng Việt</option>
+            <option value="es">Español</option>
+            <option value="fr">Français</option>
+            <option value="ja">日本語</option>
+            <option value="ko">한국어</option>
+            <option value="zh">简体中文</option>
+          </select>
         </div>
       </div>
     </div>
@@ -88,41 +72,20 @@
       <div class="container hero-grid">
         <div>
           <div class="badge-row">
-            <span class="pill">
-              <span data-i18n="vi">100% Chơi Offline</span>
-              <span data-i18n="en">100% Offline Play</span>
-            </span>
-            <span class="pill pill--gold">
-              <span data-i18n="vi">29 Ngôn Ngữ • Android &amp; iOS</span>
-              <span data-i18n="en">29 Languages • Android &amp; iOS</span>
-            </span>
+            <span class="pill" data-i18n-key="hero.badge1">100% Offline Play</span>
+            <span class="pill pill--gold" data-i18n-key="hero.badge2">29 Languages • Android &amp; iOS</span>
           </div>
 
-          <h1>
-            <span data-i18n="vi">Nông Trại Mộng Mơ</span>
-            <span data-i18n="en">Dreamy Farm: Cozy Farming</span>
-          </h1>
+          <h1 data-i18n-key="hero.title">Dreamy Farm: Cozy Farming</h1>
 
-          <p class="hero-lead" data-i18n="vi">
-            Thế giới nông trại bình yên và đầy sắc màu — nơi bạn tự tay trồng 36 loại hạt giống, chăm sóc thú cưng, thả 16 loài cá quý, nấu món ngon và trang trí ngôi nhà trong mơ mọi lúc, không cần mạng.
-          </p>
-          <p class="hero-lead" data-i18n="en">
+          <p class="hero-lead" data-i18n-key="hero.lead">
             A peaceful, heartwarming storybook farming game where you grow 36 crops, care for adorable barn animals, raise 16 fish species, cook helpful buffs, and decorate your cozy dream home — anytime, 100% offline.
           </p>
 
           <div class="cta-row">
-            <a class="btn btn--primary" href="https://play.google.com/store/apps/details?id=vn.ht.dreamyfarm" target="_blank" rel="noopener noreferrer">
-              <span data-i18n="vi">Tải trên Google Play</span>
-              <span data-i18n="en">Get on Google Play</span>
-            </a>
-            <a class="btn btn--gold" href="#support">
-              <span data-i18n="vi">Hỗ trợ &amp; App Store</span>
-              <span data-i18n="en">Support &amp; App Store</span>
-            </a>
-            <a class="btn btn--ghost" href="#features">
-              <span data-i18n="vi">Khám phá game</span>
-              <span data-i18n="en">Explore Features</span>
-            </a>
+            <a class="btn btn--primary" href="https://play.google.com/store/apps/details?id=vn.ht.dreamyfarm" target="_blank" rel="noopener noreferrer" data-i18n-key="hero.ctaPlay">Get on Google Play</a>
+            <a class="btn btn--gold" href="#support" data-i18n-key="hero.ctaSupport">Support &amp; App Store</a>
+            <a class="btn btn--ghost" href="#features" data-i18n-key="hero.ctaExplore">Explore Features</a>
           </div>
         </div>
 
@@ -130,18 +93,17 @@
           <div class="hero-card">
             <img
               src="assets/hero-banner.jpg"
-              alt="Cảnh quan Nông Trại Mộng Mơ với chú nông dân, bò sữa, gà con, vườn cây ăn quả và ao cá Koi"
+              alt="Scenic view of Dreamy Farm with a farmer, dairy cows, chicks, orchard trees, and a Koi fish pond"
+              data-i18n-alt="hero.bannerAlt"
               width="1024"
               height="500"
               fetchpriority="high"
             >
             <div class="hero-mini-bar">
-              <img src="assets/app-icon.png" alt="Biểu tượng ứng dụng Nông Trại Mộng Mơ" width="56" height="56">
+              <img src="assets/app-icon.png" alt="Dreamy Farm app icon" data-i18n-alt="hero.iconAlt" width="56" height="56">
               <div class="hero-mini-meta">
-                <strong data-i18n="vi">Nông Trại Mộng Mơ (vn.ht.dreamyfarm)</strong>
-                <strong data-i18n="en">Dreamy Farm (vn.ht.dreamyfarm)</strong>
-                <span data-i18n="vi">Miễn phí • Đánh giá 4+ • Lưu tự động &amp; Sao lưu Cloud</span>
-                <span data-i18n="en">Free • Rated 4+ • Auto Local Save &amp; Cloud Backup</span>
+                <strong data-i18n-key="hero.miniTitle">Dreamy Farm (vn.ht.dreamyfarm)</strong>
+                <span data-i18n-key="hero.miniMeta">Free • Rated 4+ • Auto Local Save &amp; Cloud Backup</span>
               </div>
             </div>
           </div>
@@ -150,33 +112,28 @@
     </section>
 
     <!-- Highlights Strip -->
-    <section class="stats-strip" aria-label="Game highlights">
+    <section class="stats-strip" aria-label="Game highlights" data-i18n-aria="stats.label">
       <div class="container">
         <ul class="stats-grid">
           <li class="stat-item">
             <span class="stat-num">36</span>
-            <span class="stat-label" data-i18n="vi">Hạt giống &amp; Hoa</span>
-            <span class="stat-label" data-i18n="en">Crops &amp; Flowers</span>
+            <span class="stat-label" data-i18n-key="stats.crops">Crops &amp; Flowers</span>
           </li>
           <li class="stat-item">
             <span class="stat-num">116</span>
-            <span class="stat-label" data-i18n="vi">Ô đất mở rộng</span>
-            <span class="stat-label" data-i18n="en">Expandable Plots</span>
+            <span class="stat-label" data-i18n-key="stats.plots">Expandable Plots</span>
           </li>
           <li class="stat-item">
             <span class="stat-num">12</span>
-            <span class="stat-label" data-i18n="vi">Cây ăn quả</span>
-            <span class="stat-label" data-i18n="en">Orchard Trees</span>
+            <span class="stat-label" data-i18n-key="stats.trees">Orchard Trees</span>
           </li>
           <li class="stat-item">
             <span class="stat-num">16</span>
-            <span class="stat-label" data-i18n="vi">Loài cá quý</span>
-            <span class="stat-label" data-i18n="en">Fish Species</span>
+            <span class="stat-label" data-i18n-key="stats.fish">Fish Species</span>
           </li>
           <li class="stat-item">
             <span class="stat-num">29</span>
-            <span class="stat-label" data-i18n="vi">Ngôn ngữ</span>
-            <span class="stat-label" data-i18n="en">Languages</span>
+            <span class="stat-label" data-i18n-key="stats.langs">Languages</span>
           </li>
         </ul>
       </div>
@@ -186,73 +143,45 @@
     <section id="features" class="section section--alt">
       <div class="container">
         <div class="section-head">
-          <h2>
-            <span data-i18n="vi">Trải nghiệm nông trại trọn vẹn</span>
-            <span data-i18n="en">A Complete Cozy Farm World</span>
-          </h2>
-          <p data-i18n="vi">Mọi hoạt động thư giãn từ trồng trọt, chăn nuôi, câu cá đến giao lưu bạn bè đều có trong một ứng dụng gọn nhẹ.</p>
-          <p data-i18n="en">Everything you love about cozy farming — crops, animals, fishing, cooking, decor, and optional social play — in one charming app.</p>
+          <h2 data-i18n-key="features.title">A Complete Cozy Farm World</h2>
+          <p data-i18n-key="features.lead">Everything you love about cozy farming — crops, animals, fishing, cooking, decor, and optional social play — in one charming app.</p>
         </div>
 
         <div class="feature-grid">
           <article class="feature-card">
             <div class="feature-icon" aria-hidden="true">🌱</div>
-            <h3>
-              <span data-i18n="vi">Trồng Trọt &amp; 4 Mùa Sống Động</span>
-              <span data-i18n="en">Crops, Orchards &amp; 4 Seasons</span>
-            </h3>
-            <p data-i18n="vi">Gieo trồng 36 loại rau củ, trái cây, hoa quý trên 116 ô đất nâng cấp cùng 12 cây ăn quả. Trải nghiệm Xuân – Hạ – Thu – Đông, ngày đêm và mưa rào tăng tốc lớn +25%.</p>
-            <p data-i18n="en">Plant 36 crops across 116 upgradeable soil plots and 12 orchard fruit trees. Enjoy Spring, Summer, Autumn, Winter, day-night cycles, and rain showers that boost growth by 25%.</p>
+            <h3 data-i18n-key="features.f1.title">Crops, Orchards &amp; 4 Seasons</h3>
+            <p data-i18n-key="features.f1.desc">Plant 36 crops across 116 upgradeable soil plots and 12 orchard fruit trees. Enjoy Spring, Summer, Autumn, Winter, day-night cycles, and rain showers that boost growth by 25%.</p>
           </article>
 
           <article class="feature-card">
             <div class="feature-icon" aria-hidden="true">🐄</div>
-            <h3>
-              <span data-i18n="vi">Chuồng Trại Chăn Nuôi Vui Nhộn</span>
-              <span data-i18n="en">Adorable Barn Animals</span>
-            </h3>
-            <p data-i18n="vi">Nuôi Gà, Vịt, Heo, Cừu và Bò sữa. Chạm trực tiếp từng con vật để cho ăn, thu hoạch trứng, sữa tươi mỗi ngày và mở Ổ Rơm nhân giống thú cưng hiếm.</p>
-            <p data-i18n="en">Raise Chickens, Ducks, Pigs, Sheep, and Cows. Tap hungry animals to feed them, collect fresh eggs and milk daily, and breed rare companions in the Nest.</p>
+            <h3 data-i18n-key="features.f2.title">Adorable Barn Animals</h3>
+            <p data-i18n-key="features.f2.desc">Raise Chickens, Ducks, Pigs, Sheep, and Cows. Tap hungry animals to feed them, collect fresh eggs and milk daily, and breed rare companions in the Nest.</p>
           </article>
 
           <article class="feature-card">
             <div class="feature-icon" aria-hidden="true">🐟</div>
-            <h3>
-              <span data-i18n="vi">Ao Cá 16 Loài &amp; Câu Cá Thư Giãn</span>
-              <span data-i18n="en">16 Fish Species &amp; Fishing</span>
-            </h3>
-            <p data-i18n="vi">Thả nuôi từ Rô Phi, Cá Chép, Cá Koi đến Cá Rồng Vàng và Cá Phượng Hoàng. Săn cá hiếm trong mini-game câu cá và hoàn thành Sổ Tay Sưu Tập để nhận Kim Cương miễn phí.</p>
-            <p data-i18n="en">Raise Tilapia, Carp, Koi, Golden Dragon Fish, and Phoenix Fish in your pond. Unwind with the fishing mini-game and complete your Collection for free Diamonds.</p>
+            <h3 data-i18n-key="features.f3.title">16 Fish Species &amp; Fishing</h3>
+            <p data-i18n-key="features.f3.desc">Raise Tilapia, Carp, Koi, Golden Dragon Fish, and Phoenix Fish in your pond. Unwind with the fishing mini-game and complete your Collection for free Diamonds.</p>
           </article>
 
           <article class="feature-card">
             <div class="feature-icon" aria-hidden="true">🍳</div>
-            <h3>
-              <span data-i18n="vi">Nhà Bếp &amp; Xe Giao Đơn Hàng</span>
-              <span data-i18n="en">Cozy Kitchen &amp; Delivery Truck</span>
-            </h3>
-            <p data-i18n="vi">Nấu món ngon từ nông sản tự trồng để nhận buff tăng tốc lớn, thêm EXP và dễ câu cá hiếm. Giao hàng trên Xe Chở Hàng ngoài Cổng Làng để nhận thưởng +35% Xu.</p>
-            <p data-i18n="en">Cook dishes from your harvest for faster growth, bonus EXP, and rare-fish luck. Fulfill Delivery Truck orders at the Village Gate for +35% bonus Coins.</p>
+            <h3 data-i18n-key="features.f4.title">Cozy Kitchen &amp; Delivery Truck</h3>
+            <p data-i18n-key="features.f4.desc">Cook dishes from your harvest for faster growth, bonus EXP, and rare-fish luck. Fulfill Delivery Truck orders at the Village Gate for +35% bonus Coins.</p>
           </article>
 
           <article class="feature-card">
             <div class="feature-icon" aria-hidden="true">🏡</div>
-            <h3>
-              <span data-i18n="vi">Trang Trí Nhà Cửa &amp; Thời Trang</span>
-              <span data-i18n="en">House Decor &amp; Wardrobe</span>
-            </h3>
-            <p data-i18n="vi">Tùy biến ngoại hình nhân vật với hàng loạt kiểu tóc, khuôn mặt, trang phục, mũ và phụ kiện. Tự do phối tường, sàn gỗ và nội thất cho căn phòng ấm cúng.</p>
-            <p data-i18n="en">Style your farmer with hairstyles, outfits, hats, and cute accessories. Decorate your bedroom with cozy walls, wooden floors, and charming furniture.</p>
+            <h3 data-i18n-key="features.f5.title">House Decor &amp; Wardrobe</h3>
+            <p data-i18n-key="features.f5.desc">Style your farmer with hairstyles, outfits, hats, and cute accessories. Decorate your bedroom with cozy walls, wooden floors, and charming furniture.</p>
           </article>
 
           <article class="feature-card">
             <div class="feature-icon" aria-hidden="true">🏆</div>
-            <h3>
-              <span data-i18n="vi">Bảng Xếp Hạng &amp; Kết Bạn Thật</span>
-              <span data-i18n="en">Leaderboards &amp; Real Friends</span>
-            </h3>
-            <p data-i18n="vi">Chơi offline 100%, hoặc bật mạng để đua Top 50, kết bạn theo mã code / tìm theo tên / từ BXH, ghé thăm nông trại thật của người chơi khác, vào Hội Làng và sao lưu Cloud.</p>
-            <p data-i18n="en">Play 100% offline, or go online for Top 50 Leaderboards, adding friends via code, name search, or Leaderboard, visiting real players' farms, Village Guilds, and Cloud Backup.</p>
+            <h3 data-i18n-key="features.f6.title">Leaderboards &amp; Real Friends</h3>
+            <p data-i18n-key="features.f6.desc">Play 100% offline, or go online for Top 50 Leaderboards, adding friends via code, name search, or Leaderboard, visiting real players' farms, Village Guilds, and Cloud Backup.</p>
           </article>
         </div>
       </div>
@@ -262,56 +191,34 @@
     <section id="screenshots" class="section">
       <div class="container">
         <div class="section-head">
-          <h2>
-            <span data-i18n="vi">Hình ảnh thực tế trong game</span>
-            <span data-i18n="en">In-Game Screenshots</span>
-          </h2>
-          <p data-i18n="vi">Đồ họa vẽ tay ấm áp, sắc nét trên cả điện thoại và máy tính bảng.</p>
-          <p data-i18n="en">Warm storybook hand-painted visuals tailored for phones and tablets.</p>
+          <h2 data-i18n-key="shots.title">In-Game Screenshots</h2>
+          <p data-i18n-key="shots.lead">Warm storybook hand-painted visuals tailored for phones and tablets.</p>
         </div>
 
         <div class="gallery-grid">
           <figure class="shot-figure">
-            <img src="assets/shot-01.jpg" alt="Màn hình chính Nông Trại Mộng Mơ" width="540" height="960" loading="lazy">
-            <figcaption>
-              <span data-i18n="vi">Nông Trại &amp; 116 Ô Đất</span>
-              <span data-i18n="en">Farm &amp; 116 Expandable Plots</span>
-            </figcaption>
+            <img src="assets/shot-01.jpg" alt="Main screen of Dreamy Farm" data-i18n-alt="shots.s1.alt" width="540" height="960" loading="lazy">
+            <figcaption data-i18n-key="shots.s1.cap">Farm &amp; 116 Expandable Plots</figcaption>
           </figure>
           <figure class="shot-figure">
-            <img src="assets/shot-02.jpg" alt="Chuồng trại nuôi gà, vịt, heo, cừu và bò" width="540" height="960" loading="lazy">
-            <figcaption>
-              <span data-i18n="vi">Chuồng Trại Vui Nhộn</span>
-              <span data-i18n="en">Cozy Barn Animals</span>
-            </figcaption>
+            <img src="assets/shot-02.jpg" alt="Barn with chickens, ducks, pigs, sheep, and cows" data-i18n-alt="shots.s2.alt" width="540" height="960" loading="lazy">
+            <figcaption data-i18n-key="shots.s2.cap">Cozy Barn Animals</figcaption>
           </figure>
           <figure class="shot-figure">
-            <img src="assets/shot-03.jpg" alt="Ao cá với 16 loài cá đặc sắc" width="540" height="960" loading="lazy">
-            <figcaption>
-              <span data-i18n="vi">Ao Cá 16 Loài Quý</span>
-              <span data-i18n="en">16 Pond Fish Species</span>
-            </figcaption>
+            <img src="assets/shot-03.jpg" alt="Fish pond with 16 unique species" data-i18n-alt="shots.s3.alt" width="540" height="960" loading="lazy">
+            <figcaption data-i18n-key="shots.s3.cap">16 Pond Fish Species</figcaption>
           </figure>
           <figure class="shot-figure">
-            <img src="assets/shot-04.jpg" alt="Mini-game câu cá thư giãn" width="540" height="960" loading="lazy">
-            <figcaption>
-              <span data-i18n="vi">Câu Cá Thư Giãn</span>
-              <span data-i18n="en">Relaxing Fishing</span>
-            </figcaption>
+            <img src="assets/shot-04.jpg" alt="Relaxing fishing mini-game" data-i18n-alt="shots.s4.alt" width="540" height="960" loading="lazy">
+            <figcaption data-i18n-key="shots.s4.cap">Relaxing Fishing</figcaption>
           </figure>
           <figure class="shot-figure">
-            <img src="assets/shot-05.jpg" alt="Nhà bếp nấu các món ăn tăng sức mạnh" width="540" height="960" loading="lazy">
-            <figcaption>
-              <span data-i18n="vi">Nhà Bếp Món Ngon</span>
-              <span data-i18n="en">Farm Kitchen Buffs</span>
-            </figcaption>
+            <img src="assets/shot-05.jpg" alt="Farm kitchen cooking buff dishes" data-i18n-alt="shots.s5.alt" width="540" height="960" loading="lazy">
+            <figcaption data-i18n-key="shots.s5.cap">Farm Kitchen Buffs</figcaption>
           </figure>
           <figure class="shot-figure">
-            <img src="assets/shot-06.jpg" alt="Trang trí nhà cửa và tủ trang phục" width="540" height="960" loading="lazy">
-            <figcaption>
-              <span data-i18n="vi">Trang Trí Nhà &amp; Trang Phục</span>
-              <span data-i18n="en">House Decor &amp; Wardrobe</span>
-            </figcaption>
+            <img src="assets/shot-06.jpg" alt="House decor and character wardrobe" data-i18n-alt="shots.s6.alt" width="540" height="960" loading="lazy">
+            <figcaption data-i18n-key="shots.s6.cap">House Decor &amp; Wardrobe</figcaption>
           </figure>
         </div>
       </div>
@@ -321,43 +228,28 @@
     <section id="faq" class="section section--alt" aria-labelledby="faq-heading">
       <div class="container">
         <div class="section-head">
-          <h2 id="faq-heading">
-            <span data-i18n="vi">Câu hỏi thường gặp</span>
-            <span data-i18n="en">Frequently Asked Questions</span>
-          </h2>
+          <h2 id="faq-heading" data-i18n-key="faq.title">Frequently Asked Questions</h2>
         </div>
 
         <div class="faq-list">
           <details class="faq-item" name="faq">
-            <summary>
-              <span data-i18n="vi">Game có cần kết nối mạng để chơi không?</span>
-              <span data-i18n="en">Do I need an internet connection to play?</span>
-            </summary>
+            <summary data-i18n-key="faq.q1">Do I need an internet connection to play?</summary>
             <div class="faq-body">
-              <p data-i18n="vi">Không. Toàn bộ lối chơi cốt lõi (trồng trọt, chăn nuôi, ao cá, câu cá, nấu ăn, giao đơn hàng, trang trí nhà và thời trang) đều hoạt động 100% offline và lưu tự động trên thiết bị. Chỉ các tính năng tùy chọn như Bảng Xếp Hạng, Bạn Bè Thật, Sạp Hàng Online, Hội Làng và Sao lưu Cloud mới cần mạng.</p>
-              <p data-i18n="en">No. All core gameplay (crops, animals, fish pond, fishing, cooking, delivery orders, house decor, and wardrobe) works 100% offline with automatic local saving. Only optional features like Leaderboards, Real Friends, Online Stall, Village Guild, and Cloud Backup require internet.</p>
+              <p data-i18n-html="faq.a1">No. All core gameplay (crops, animals, fish pond, fishing, cooking, delivery orders, house decor, and wardrobe) works 100% offline with automatic local saving. Only optional features like Leaderboards, Real Friends, Online Stall, Village Guild, and Cloud Backup require internet.</p>
             </div>
           </details>
 
           <details class="faq-item" name="faq">
-            <summary>
-              <span data-i18n="vi">Làm sao chuyển tiến trình nông trại sang máy mới?</span>
-              <span data-i18n="en">How do I transfer my farm to a new device?</span>
-            </summary>
+            <summary data-i18n-key="faq.q2">How do I transfer my farm to a new device?</summary>
             <div class="faq-body">
-              <p data-i18n="vi">Mở <strong>Cài Đặt → Sao lưu Cloud</strong> để tạo mã khôi phục 8 ký tự trên máy cũ, sau đó nhập mã này trên máy mới để khôi phục toàn bộ nông trại. Hãy giữ bí mật mã khôi phục của riêng bạn.</p>
-              <p data-i18n="en">Open <strong>Settings → Cloud Backup</strong> on your old device to receive an 8-character recovery code, then enter it on your new device to restore your entire farm. Keep your recovery code private.</p>
+              <p data-i18n-html="faq.a2">Open <strong>Settings → Cloud Backup</strong> on your old device to receive an 8-character recovery code, then enter it on your new device to restore your entire farm. Keep your recovery code private.</p>
             </div>
           </details>
 
           <details class="faq-item" name="faq">
-            <summary>
-              <span data-i18n="vi">Tôi có thể xóa dữ liệu trực tuyến của mình không?</span>
-              <span data-i18n="en">Can I delete my online data?</span>
-            </summary>
+            <summary data-i18n-key="faq.q3">Can I delete my online data?</summary>
             <div class="faq-body">
-              <p data-i18n="vi">Có. Bạn có thể xóa vĩnh viễn toàn bộ dữ liệu trực tuyến (Bảng Xếp Hạng, Sao lưu Cloud, Sạp Hàng, Bạn Bè, Hội Làng, lượt ghé thăm) ngay trong <strong>Cài Đặt → Quyền Riêng Tư → Xóa dữ liệu trực tuyến</strong>. Xem thêm tại <a href="privacy-policy.html">Chính sách bảo mật</a>.</p>
-              <p data-i18n="en">Yes. You can permanently delete all online data (Leaderboard, Cloud Backup, Stall, Friends, Guild, visits) anytime in <strong>Settings → Privacy → Delete Online Data</strong>. Read more in our <a href="privacy-policy.html">Privacy Policy</a>.</p>
+              <p data-i18n-html="faq.a3">Yes. You can permanently delete all online data (Leaderboard, Cloud Backup, Stall, Friends, Guild, visits) anytime in <strong>Settings → Privacy → Delete Online Data</strong>. Read more in our <a href="privacy-policy.html">Privacy Policy</a>.</p>
             </div>
           </details>
         </div>
@@ -369,12 +261,8 @@
       <div class="container">
         <div class="support-box">
           <div>
-            <h2>
-              <span data-i18n="vi">Cần hỗ trợ hoặc góp ý?</span>
-              <span data-i18n="en">Need Support or Have Feedback?</span>
-            </h2>
-            <p data-i18n="vi">Nếu bạn gặp sự cố kỹ thuật, thắc mắc về mua hàng trong ứng dụng hoặc muốn đóng góp ý tưởng cho Nông Trại Mộng Mơ, hãy gửi email cho chúng tôi bất cứ lúc nào.</p>
-            <p data-i18n="en">If you experience a technical issue, have an in-app purchase question, or want to share ideas for Dreamy Farm, feel free to email us anytime.</p>
+            <h2 data-i18n-key="support.title">Need Support or Have Feedback?</h2>
+            <p data-i18n-key="support.desc">If you experience a technical issue, have an in-app purchase question, or want to share ideas for Dreamy Farm, feel free to email us anytime.</p>
           </div>
           <a class="btn btn--gold" href="mailto:yenitony917@gmail.com">yenitony917@gmail.com</a>
         </div>
@@ -387,34 +275,16 @@
       <div class="footer-brand">
         <img src="assets/app-icon.png" alt="" width="40" height="40" loading="lazy">
         <div>
-          <strong data-i18n="vi">Nông Trại Mộng Mơ</strong>
-          <strong data-i18n="en">Dreamy Farm</strong>
+          <strong data-i18n-key="brand.name">Dreamy Farm</strong>
           <span>© 2026–2027 Dreamy Farm • vn.ht.dreamyfarm</span>
         </div>
       </div>
 
       <ul class="footer-links">
-        <li>
-          <a href="index.html">
-            <span data-i18n="vi">Trang chủ</span>
-            <span data-i18n="en">Home</span>
-          </a>
-        </li>
-        <li>
-          <a href="privacy-policy.html">
-            <span data-i18n="vi">Chính sách bảo mật</span>
-            <span data-i18n="en">Privacy Policy</span>
-          </a>
-        </li>
-        <li>
-          <a href="terms.html">
-            <span data-i18n="vi">Điều khoản sử dụng</span>
-            <span data-i18n="en">Terms of Service</span>
-          </a>
-        </li>
-        <li>
-          <a href="mailto:yenitony917@gmail.com">yenitony917@gmail.com</a>
-        </li>
+        <li><a href="index.html" data-i18n-key="nav.home">Home</a></li>
+        <li><a href="privacy-policy.html" data-i18n-key="nav.privacy">Privacy Policy</a></li>
+        <li><a href="terms.html" data-i18n-key="nav.terms">Terms of Service</a></li>
+        <li><a href="mailto:yenitony917@gmail.com">yenitony917@gmail.com</a></li>
       </ul>
     </div>
   </footer>
